@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57068206535",
+    "project_id": "media-pembelajaran-2026",
+    "storage_bucket": "media-pembelajaran-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57068206535:android:498b9c85ef4618e728c1e2",
+        "android_client_info": {
+          "package_name": "com.example.media_pembelajaran"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkX9Dq_x9IVoVxsQ56Tos1da5orVeZAcU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
